@@ -1,6 +1,6 @@
-# Welcome to the RAMLTools wiki!
+# Welcome to the RAMLTools wiki
 
-Which comprises the following VSCode and VS2017 projects:
+This repo comprises the following VSCode and VS2017 projects:
 
 1. RAML 1 Parser
 
